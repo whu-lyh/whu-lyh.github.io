@@ -135,7 +135,7 @@ Powerline inspection software development, *2021.03-2021.06*, \| `C++` \| `Qt` \
 
 Reviewer for Conferences: MMT2025
 
-Review for Journals: ISPRS Journal, IEEE TASE, IEEE IoT-J, IEEE TAI, IEEE RAL, RS
+Review for Journals: ISPRS Journal, IEEE IoT-J, IEEE TASE, IEEE RAL, IEEE TAI, RS, The Visual Computer, Applied Sciences
 
 # 🏫 Teachings
 
@@ -145,7 +145,7 @@ Modern Sensors and Detection Technology (2025Fall, 2026Fall).
 
 + Graduate student
 
-ADAS Applications (2025Spring), STM32 Development (2026Fall), Technical Drawing (2026Fall).
+ADAS Applications (2025Spring,2027Spring), STM32 System Development (2026Fall), Technical Drawing (2026Fall).
 
 # 🎖 Selected Honors and Awards
 - *2022.12*, China Association for Geographic Information Society (CAGIS), Science and Technology Progress Award for Geographic Information, **Second** Class Prize, Rank **three**.
